@@ -7,4 +7,3 @@ public @interface RequiredRoles {
 
 ```
 
-나는 신입 개발자를 채용하는 면접관이야
